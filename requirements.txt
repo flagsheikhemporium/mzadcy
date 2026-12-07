@@ -1,0 +1,11 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+matplotlib>=3.7,<4
+numpy>=1.24,<2
+pandas>=2,<3
+scipy>=1.10,<2
+tqdm>=4.65,<5
+yfinance>=0.2.54,<2
+python-binance>=1,<2
+requests>=2.31,<3
+scikit-learn>=1.3,<2
+ta==0.11.0
